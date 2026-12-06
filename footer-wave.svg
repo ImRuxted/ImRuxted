@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="100%" height="140">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#8957E5" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#238636" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#238636" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#8957E5" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+  <style>
+    .w1 { animation: moveWave1 7s ease-in-out infinite alternate; }
+    .w2 { animation: moveWave2 5s ease-in-out infinite alternate; }
+    .tag { font-family: monospace; font-size: 13px; font-weight: 600; fill: #E6EDF3; letter-spacing: 1.5px; }
+    @keyframes moveWave1 { 0% { transform: translateX(-25px); } 100% { transform: translateX(25px); } }
+    @keyframes moveWave2 { 0% { transform: translateX(25px); } 100% { transform: translateX(-25px); } }
+  </style>
+  <path class="w2" d="M-60,65 C150,15 320,115 540,60 C720,15 840,95 960,55 L960,140 L-60,140 Z" fill="url(#wave2)" />
+  <path class="w1" d="M-60,82 C180,130 350,35 580,85 C740,120 850,55 960,80 L960,140 L-60,140 Z" fill="url(#wave1)" />
+  <text x="50%" y="116" text-anchor="middle" class="tag">EXECUTION OVER NOISE · BUILT TO LAST</text>
+</svg>
