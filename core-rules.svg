@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="100%" height="340">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#131A24" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" />
+      <stop offset="50%" stop-color="#8957E5" />
+      <stop offset="100%" stop-color="#3FB950" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sec-title {
+      font-family: monospace;
+      font-size: 18px;
+      font-weight: 700;
+      fill: #58A6FF;
+      letter-spacing: 2px;
+      animation: titlePulse 3.2s ease-in-out infinite;
+    }
+    .item-title {
+      font-family: monospace;
+      font-size: 13.5px;
+      font-weight: 700;
+      fill: #E6EDF3;
+      animation: letterDrift 4s ease-in-out infinite;
+    }
+    .item-desc {
+      font-family: monospace;
+      font-size: 13px;
+      fill: #9BA3B0;
+      animation: textShimmer 5s ease-in-out infinite;
+    }
+    .quote-text {
+      font-family: monospace;
+      font-size: 13.5px;
+      font-style: italic;
+      fill: #C9D1D9;
+      animation: quoteGlow 4.5s ease-in-out infinite;
+    }
+    @keyframes titlePulse {
+      0%, 100% { fill: #58A6FF; opacity: 0.85; }
+      50% { fill: #A371F7; opacity: 1; }
+    }
+    @keyframes letterDrift {
+      0%, 100% { transform: translateX(0px); fill: #E6EDF3; }
+      50% { transform: translateX(4px); fill: #79C0FF; }
+    }
+    @keyframes textShimmer {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 1; fill: #D0D7DE; }
+    }
+    @keyframes quoteGlow {
+      0%, 100% { fill: #8B949E; }
+      50% { fill: #E6EDF3; }
+    }
+  </style>
+
+  <rect width="900" height="340" rx="12" fill="url(#cardBg)" stroke="#21262D" stroke-width="1.5" />
+
+  
+  <text x="32" y="42" class="sec-title">CORE FOCUS</text>
+  <rect x="32" y="52" width="140" height="2" rx="1" fill="url(#accentGrad)" />
+
+  <text x="32" y="84">
+    <tspan class="item-title" style="animation-delay: 0s;">Systems &amp; Architecture:</tspan>
+    <tspan class="item-desc" style="animation-delay: 0.2s;"> Resilient services, clean data flows, predictable execution.</tspan>
+  </text>
+
+  <text x="32" y="114">
+    <tspan class="item-title" style="animation-delay: 0.4s;">Infrastructure:</tspan>
+    <tspan class="item-desc" style="animation-delay: 0.6s;"> Linux environments, networking, automation, bare-metal &amp; cloud.</tspan>
+  </text>
+
+  <text x="32" y="144">
+    <tspan class="item-title" style="animation-delay: 0.8s;">Low-Level &amp; Hardware:</tspan>
+    <tspan class="item-desc" style="animation-delay: 1s;"> Embedded logic, telemetry, physical-to-digital interfaces.</tspan>
+  </text>
+
+  <line x1="32" y1="172" x2="868" y2="172" stroke="#21262D" stroke-width="1.5" />
+
+  
+  <text x="32" y="206" class="sec-title">OPERATING RULES</text>
+  <rect x="32" y="216" width="185" height="2" rx="1" fill="url(#accentGrad)" />
+
+  <text x="32" y="250" class="quote-text">"Clarity scales better than cleverness."</text>
+  <text x="32" y="276" class="quote-text">"Reliability is built in design, not patched in production."</text>
+  <text x="32" y="308" class="item-title" style="fill: #3FB950;">RUXTED // DETERMINISTIC EXECUTION OVER NOISE</text>
+</svg>
